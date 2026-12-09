@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --agro-primary: #1b5e20;
+  --agro-primary-dark: #134417;
+  --agro-secondary: #795548;
+  --agro-accent: #8bc34a;
+  --agro-cream: #f8f7f0;
+  --agro-white: #ffffff;
+  --agro-charcoal: #263238;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--agro-cream);
+    color: var(--agro-charcoal);
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-family: "Poppins", sans-serif;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popScale {
+  0% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes whatsappPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(27, 94, 32, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(27, 94, 32, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.45s ease-out both;
+}
+
+.animate-pop {
+  animation: popScale 0.25s ease-out both;
+}
+
+.animate-whatsapp {
+  animation: whatsappPulse 2.4s infinite;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
